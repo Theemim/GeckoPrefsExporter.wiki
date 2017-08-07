@@ -36,7 +36,7 @@ reMatchPrefValue:  true,
 #### Example 4:
 Problem: You want to export prefs that are on your reference list but are set to a different value.  Solution: Create an array of arrays containing the name:value pairs you want and an include function.  Add both of those to the GeckoPrefsExporter source:
 ```
-var refArray = [
+var refPrefs = [
   ["privacy.clearOnShutdown.cache", true],
   ["privacy.clearOnShutdown.cookies", true],
   ["privacy.clearOnShutdown.downloads", true],
