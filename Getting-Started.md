@@ -4,7 +4,7 @@
 4. Open [Scratchpad](https://developer.mozilla.org/en-US/docs/Tools/Scratchpad) and set the environment to browser.
 5. Open the [Browser Console](https://developer.mozilla.org/en-US/docs/Tools/Browser_Console) if you want to see the messages that go there.
 6. Open the GeckoPrefsExporter.js you reviewed in Step #2 using Scratchpad's Open File feature or carefully copy/paste that file's contents into Scratchpad.
-7. Correct file opened and what appears in Scratchpad is OK to execute?
+7. Final check: what appears in Scratchpad is OK to execute?
 8. Click Run
 9. GeckoPrefsExporter.js will read the prefs, prepare its output, then display a file save dialog.  Given the nature of what is stored in prefs, and thus what will be stored in the export file, I recommend that you save the file to a *private* location.
 10. Open the saved file with a text editor and behold your preferences.
