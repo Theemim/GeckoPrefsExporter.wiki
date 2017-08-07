@@ -1,7 +1,7 @@
 #### Example 1:
-Problem: You want to export prefs with names that match the [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `/telemetry|reporting/`.  Solution: set the filter properties like so:
+Problem: You want to export prefs with names that match the [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `/telemetry|reporting/i`.  Solution: set the filter properties like so:
 ```
-include:           /telemetry|reporting/,
+include:           /telemetry|reporting/i,
 exclude:           undefined,
 reMatchPrefName:   true,
 reMatchPrefValue:  false,
@@ -16,7 +16,7 @@ reMatchPrefName:   false,
 reMatchPrefValue:  true,
 ```
 #### Example 3:
-Problem: You want to export prefs with names or values that match `/privacy/` but you don't want to include prefs that you already know about.  Solution: First create an array of the pref names you want to exclude and add that to the GeckoPrefsExporter source:
+Problem: You want to export prefs with names or values that match `/privacy/i` but you don't want to include prefs that you already know about.  Solution: First create an array of the pref names you want to exclude and add that to the GeckoPrefsExporter source:
 ```
 var excArray = [
   "privacy.clearOnShutdown.cache",
@@ -27,7 +27,7 @@ var excArray = [
 ```
 Then set the filter properties like so:
 ```
-include:           /privacy/,
+include:           /privacy/i,
 exclude:           excArray,
 reMatchPrefName:   true,
 reMatchPrefValue:  true,
