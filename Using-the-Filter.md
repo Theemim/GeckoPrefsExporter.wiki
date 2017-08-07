@@ -10,7 +10,7 @@ reMatchPrefValue:  false,
 #### Example 2:
 Problem: You want to export prefs with values that look like HTTP or HTTPS URLs.  Solution: set the filter properties like so:
 ```
-include:           /^https?:\/\//i,
+include:           /^https?:\/\/.+/i,
 exclude:           undefined,
 reMatchPrefName:   false,
 reMatchPrefValue:  true,
