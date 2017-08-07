@@ -1,10 +1,13 @@
-My test results:
+My compatibility test results:
 
-* Firefox 57 Nightly (Windows, PortableApp): OK
-* Firefox 54.0.1 (Windows, PortableApp): OK
-* Firefox ESR 52.2.1 (Windows, PortableApp): OK
-* Thunderbird 52.2.0 (Windows, PortableApp): Doesn't work when Developer Tools -> Scratchpad is used.  OK if Developer Tools -> Developer Toolbox -> Scratchpad is used.
-* SeaMonkey 2.46 (Windows, PortableApp): OK
-* TorBrowser 7.0.2 (Windows): OK
+|App               |OS     |Result|
+|:-----------------|:------|:---|
+|Firefox 57 Nightly|Windows|OK|
+|Firefox 54.0.1    |Windows|OK|
+|Firefox ESR 52.2.1|Windows|OK|
+|Thunderbird 52.2.0|Windows|FAIL when Developer Tools -> Scratchpad is used.<br />OK if Developer Tools -> Developer Toolbox -> Scratchpad is used.|
+|SeaMonkey 2.46    |Windows|OK|
+|Palemoon 27.4.1   |Windows|OK|
+|TorBrowser 7.0.2  |Windows|OK|
 
-I haven't tried other applications or operating systems yet.
+I haven't tried other applications or operating systems yet.  
