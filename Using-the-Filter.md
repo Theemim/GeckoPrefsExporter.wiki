@@ -59,4 +59,4 @@ reMatchPrefValue:  true,  // Showing it, but doesn't apply because no RegExp fil
 ```
 
 #### Notes:
-If you modify the source of GeckoPrefsExporter while in Scratchpad the changes will not be automatically saved.  If you want to keep your changes you will have to save them.  You could, if you wanted to, create several copies of GeckoPrefsExporter where each one performs a different type of export.
+If you modify the source of GeckoPrefsExporter while in Scratchpad the changes will not be automatically saved.  If you want to keep your changes you will have to save them.  You could, if you wanted to, create several copies of GeckoPrefsExporter where each one performs a different type of filtered export.
