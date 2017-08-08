@@ -1,6 +1,6 @@
 1. Acquire the latest GeckoPrefsExporter.js.
 2. **Look at the contents of GeckoPrefsExporter.js and make sure you are comfortable with what it does**.  This is something that you should *always* do before running something in Scratchpad.  Especially when you will be executing it in browser context.  The default options will produce a non-filtered txt output file with all pref fields included, and stats will go to the console.  Which will be fine for your first run at least.
-3. If you like, you can try it in a test profile first: [creating and removing profiles](https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles).
+3. If you like, you can try it in a [test profile](https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles) or [test portable](https://portableapps.com/apps/internet/firefox_portable) first.
 4. Open [Scratchpad](https://developer.mozilla.org/en-US/docs/Tools/Scratchpad) and set the environment to browser.
 5. Open the [Browser Console](https://developer.mozilla.org/en-US/docs/Tools/Browser_Console) if you want to see the messages that go there.
 6. Open the GeckoPrefsExporter.js you reviewed in Step #2 using Scratchpad's Open File feature or carefully copy/paste that file's contents into Scratchpad.
