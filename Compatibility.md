@@ -3,8 +3,9 @@ Initial compatibility test results:
 |App               |OS     |Result|
 |:-----------------|:------|:---|
 |Firefox 57 Nightly|Windows|OK|
-|Firefox 55 Beta   |Windows|OK|
+|Firefox 55.0      |Windows|OK|
 |Firefox 54.0.1    |Windows|OK|
+|Firefox ESR 52.3.0|Windows|OK|
 |Firefox ESR 52.2.1|Windows|OK|
 |Palemoon 27.4.1   |Windows|OK|
 |SeaMonkey 2.46    |Windows|OK|
