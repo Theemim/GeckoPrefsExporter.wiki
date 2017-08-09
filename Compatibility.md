@@ -1,4 +1,4 @@
-Initial compatibility test results:
+Initial compatibility tests:
 
 |App               |OS     |Result|
 |:-----------------|:------|:---|
@@ -12,4 +12,6 @@ Initial compatibility test results:
 |Thunderbird 52.2.0|Windows|FAIL: Developer Tools -> Scratchpad<br />OK: Developer Tools -> Developer Toolbox -> Scratchpad|
 |TorBrowser 7.0.2  |Windows|OK|
 |Waterfox 54.0.1   |Windows|OK|
+
+
  
