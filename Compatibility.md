@@ -8,7 +8,7 @@ Initial compatibility test results:
 |Firefox ESR 52.2.1|Windows|OK|
 |Palemoon 27.4.1   |Windows|OK|
 |SeaMonkey 2.46    |Windows|OK|
-|Thunderbird 52.2.0|Windows|FAIL when Developer Tools -> Scratchpad is used.<br />OK if Developer Tools -> Developer Toolbox -> Scratchpad is used.|
+|Thunderbird 52.2.0|Windows|FAIL: Developer Tools -> Scratchpad<br />OK: Developer Tools -> Developer Toolbox -> Scratchpad.|
 |TorBrowser 7.0.2  |Windows|OK|
 |Waterfox 54.0.1   |Windows|OK|
  
