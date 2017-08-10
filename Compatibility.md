@@ -14,7 +14,6 @@ Initial compatibility tests:
 |TorBrowser 7.0.2  |Windows|OK|
 |Waterfox 54.0.1   |Windows|OK|
 
-I think it is likely to work in other cases too.
 
 
  
