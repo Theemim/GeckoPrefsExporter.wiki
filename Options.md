@@ -1,3 +1,4 @@
+The names, arrangement, and commenting of the options section will help you to understand what each setting does.  Here are few examples of how to achieve certain tasks.
 #### 1. Export the names of the preferences used by an application
 Set options.txtCsv as shown below and perform a txt or csv export.
 ```
