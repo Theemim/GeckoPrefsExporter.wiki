@@ -25,22 +25,22 @@ status: {
 Set options.filter as shown below and perform your export.
 ```
 filter: {
-  include:           /telemetry|reporting/i,  // Must match to be included.
-  exclude:           undefined,               // If matches will be excluded (priority)
-  reMatchPrefName:   true,                    // Apply RegExps to pref name
-  reMatchPrefValue:  false,                   // Apply RegExps to pref value
-  debug:             false,                   // In case of trouble with filtering
+  include:          /telemetry|reporting/i,  // Must match to be included.
+  exclude:          undefined,               // If matches will be excluded (priority)
+  reMatchPrefName:  true,                    // Apply RegExps to pref name
+  reMatchPrefValue: false,                   // Apply RegExps to pref value
+  debug:            false,                   // In case of trouble with filtering
 },
 ```
 #### 4. Export prefs with values that look like HTTP or HTTPS URLs.
 Set options.filter as shown below and perform your export.
 ```
 filter: {
-  include:             /^https?:\/\/.+/i,      // Must match to be included.
-  exclude:             undefined,              // If matches will be excluded (priority)
-  reMatchPrefName:     false,                  // Apply RegExps to pref name
-  reMatchPrefValue:    true,                   // Apply RegExps to pref value
-  debug:               false,                  // In case of trouble with filtering
+  include:             /^https?:\/\/.+/i,   // Must match to be included.
+  exclude:             undefined,           // If matches will be excluded (priority)
+  reMatchPrefName:     false,               // Apply RegExps to pref name
+  reMatchPrefValue:    true,                // Apply RegExps to pref value
+  debug:               false,               // In case of trouble with filtering
 },
 ```
 #### 5. Export prefs with names or values that match `/privacy/i` but don't include prefs with names that are on a list.
