@@ -1,4 +1,4 @@
-Initial compatibility tests:
+GPE uses APIs that are common to Gecko-based applications.  So I would expect it to work in most if not all of them.  These are the results of my initial compatibility tests:
 
 |App               |OS     |Result|
 |:-----------------|:------|:---|
@@ -13,7 +13,3 @@ Initial compatibility tests:
 |Thunderbird 52.2.0|Windows|Developer Tools -> Scratchpad = Scratchpad error<br />Developer Tools -> Developer Toolbox -> Scratchpad = OK|
 |TorBrowser 7.0.2  |Windows|OK|
 |Waterfox 54.0.1   |Windows|OK|
-
-
-
- 
