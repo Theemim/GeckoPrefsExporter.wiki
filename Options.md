@@ -37,7 +37,7 @@ Set options.filter as shown below and perform your export.
 ```
 filter: {
   include:             /^https?:\/\/.+/i,    // Include if matched
-  exclude:             undefined,            // Excluded if matched (priority)
+  exclude:             undefined,            // Exclude if matched (priority)
   reMatchPrefName:     false,                // Apply RegExps to pref name
   reMatchPrefValue:    true,                 // Apply RegExps to pref value
   debug:               false,                // In case of trouble with filtering
