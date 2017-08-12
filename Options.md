@@ -80,7 +80,7 @@ function incFunc(pref) {
   return(index >= 0);
 }
 ```
-Then set the filter properties like so:
+Then set the filter properties as shown below and perform your export.
 ```
 filter: {
   include:             incFunc,            // Must match to be included.
