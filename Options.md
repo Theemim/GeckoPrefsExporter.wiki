@@ -56,8 +56,8 @@ var excArray = [
 Then set options.filter as shown below and perform your export.
 ```
 filter: {
-  include:             /privacy/i,         // Must match to be included.
-  exclude:             excArray,           // If matches will be excluded (priority)
+  include:             /privacy/i,         // Include if matched
+  exclude:             excArray,           // Exclude if matched (priority)
   reMatchPrefName:     true,               // Apply RegExps to pref name
   reMatchPrefValue:    true,               // Apply RegExps to pref value
   debug:               false,              // In case of trouble with filtering
