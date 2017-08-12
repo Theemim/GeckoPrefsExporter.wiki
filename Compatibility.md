@@ -14,4 +14,4 @@ GPE uses APIs that are common to Gecko-based applications.  So I would expect it
 |TorBrowser 7.0.2  |Windows|OK|
 |Waterfox 54.0.1   |Windows|OK|
 
-[Getting Started] (https://github.com/Theemim/GeckoPrefsExporter/wiki/Getting-Started)
+[Getting Started](https://github.com/Theemim/GeckoPrefsExporter/wiki/Getting-Started)
