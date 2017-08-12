@@ -1,22 +1,49 @@
-#### Example 1:
-Problem: You want to export prefs with names that match the [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `/telemetry|reporting/i`.  Solution: set the filter properties like so:
+#### 1. Export the names of the preferences used by an application
+Set options.txtCsv as shown below and perform a txt or csv export.
 ```
-include:           /telemetry|reporting/i,
-exclude:           undefined,
-reMatchPrefName:   true,
-reMatchPrefValue:  false,
+txtCsv: {
+    outputPrefName:      true,            // Output pref name field?
+    outputPrefStatus:    false,           // Output pref status field?
+    outputPrefType:      false,           // Output pref type field?
+    outputPrefValue:     false,           // Output pref value field?
+    outputPrefDefValue:  false,           // Output pref default value field?
+    outputHeader:        false,           // Output header with field descriptions?
+  },
 ```
 
-#### Example 2:
-Problem: You want to export prefs with values that look like HTTP or HTTPS URLs.  Solution: set the filter properties like so:
+#### 2.  Export only those prefs which are userset (not at their default values)
+Set options.prefilter.status as shown below and perform your export.
 ```
-include:           /^https?:\/\/.+/i,
-exclude:           undefined,
-reMatchPrefName:   false,
-reMatchPrefValue:  true,
+status: {
+  incUserset:        true,            // Include prefs with status userset?
+  incDefault:        false,           // Include prefs with status default?
+  incLocked:         false,           // Include prefs with status locked?
+},
 ```
-#### Example 3:
-Problem: You want to export prefs with names or values that match `/privacy/i` but you don't want to include prefs that you already know about.  Solution: First create an array of the pref names you want to exclude and add that to the GeckoPrefsExporter source:
+#### 3.  Export prefs with names that match the [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `/telemetry|reporting/i`.
+Set options.filter as shown below and perform your export.
+```
+filter: {
+  include:             /telemetry|reporting/i,  // Must match to be included.
+  exclude:             undefined,               // If matches will be excluded (priority)
+  reMatchPrefName:     true,                    // Apply RegExps to pref name
+  reMatchPrefValue:    false,                   // Apply RegExps to pref value
+  debug:               false,                   // In case of trouble with filtering
+},
+```
+#### 4. Export prefs with values that look like HTTP or HTTPS URLs.
+Set options.filter as shown below and perform your export.
+```
+filter: {
+  include:             /^https?:\/\/.+/i,      // Must match to be included.
+  exclude:             undefined,              // If matches will be excluded (priority)
+  reMatchPrefName:     false,                  // Apply RegExps to pref name
+  reMatchPrefValue:    true,                   // Apply RegExps to pref value
+  debug:               false,                  // In case of trouble with filtering
+},
+```
+#### 5. Export prefs with names or values that match `/privacy/i` but don't include prefs with names that are on a list.
+First create an array of the pref names you want to exclude and add that to the GeckoPrefsExporter source:
 ```
 var excArray = [
   "privacy.clearOnShutdown.cache",
@@ -25,16 +52,19 @@ var excArray = [
   "privacy.clearOnShutdown.formdata",
 ];
 ```
-Then set the filter properties like so:
+Then set options.filter as shown below and perform your export.
 ```
-include:           /privacy/i,
-exclude:           excArray,
-reMatchPrefName:   true,
-reMatchPrefValue:  true,
+filter: {
+  include:             /privacy/i,         // Must match to be included.
+  exclude:             excArray,           // If matches will be excluded (priority)
+  reMatchPrefName:     true,               // Apply RegExps to pref name
+  reMatchPrefValue:    true,               // Apply RegExps to pref value
+  debug:               false,              // In case of trouble with filtering
+},
 ```
 
-#### Example 4:
-Problem: You want to export prefs that are on your reference list but are set to a different value.  Solution: Create an array of arrays containing the name:value pairs you want and an include function.  Add both of those to the GeckoPrefsExporter source:
+#### 6.  Export prefs that are on your reference list but that have a different value.
+First create an array of arrays containing the name:value pairs you want and a function to perform the inclusion check:
 ```
 var refPrefs = [
   ["privacy.clearOnShutdown.cache", true],
@@ -52,8 +82,11 @@ function incFunc(pref) {
 ```
 Then set the filter properties like so:
 ```
-include:           incFunc,
-exclude:           undefined,
-reMatchPrefName:   true,  // Showing it, but doesn't apply because no RegExp filter
-reMatchPrefValue:  true,  // Showing it, but doesn't apply because no RegExp filter
+filter: {
+  include:             incFunc,            // Must match to be included.
+  exclude:             undefined,          // If matches will be excluded (priority)
+  reMatchPrefName:     true,               // Apply RegExps to pref name
+  reMatchPrefValue:    true,               // Apply RegExps to pref value
+  debug:               false,              // In case of trouble with filtering
+},
 ```
