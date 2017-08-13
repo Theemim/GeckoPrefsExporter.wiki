@@ -1,4 +1,4 @@
-The names, arrangement, and commenting of the options section will help you to understand what each setting does.  Here are few examples of how to achieve certain tasks.
+The names, arrangement, and commenting of the options section will help you to understand what each setting does.  Here are examples of how to accomplish some tasks.
 #### 1.  Export the names of the preferences used by an application.
 
 Set options.txtCsv as shown below and perform a txt or csv export.
@@ -43,7 +43,9 @@ filter: {
   debug:               false,                // In case of trouble with filtering
 },
 ```
-#### 5. Export prefs with names or values that match `/privacy/i` but don't include prefs with names that are on a list.
+#### 5. Export prefs in function call format so that you can compare them to those in a source file.  For example, diffing against someone's user.js or comparing functional call results via a tool like [firefox-prefjs-surveyer](https://github.com/cat-in-136/firefox-prefjs-surveyer).
+Set options.exportFormat to "js", adjust options.js if necessary, and perform your export.  Then compare your results.
+#### 6. Export prefs with names or values that match `/privacy/i` but don't include prefs with names that are on a list.
 First create an array of the pref names you want to exclude and add that to the GeckoPrefsExporter source:
 ```
 var excArray = [
@@ -63,7 +65,7 @@ filter: {
   debug:               false,              // In case of trouble with filtering
 },
 ```
-#### 6.  Export prefs that are on your reference list but that have a different value.
+#### 7.  Export prefs that are on your reference list but that have a different value.
 First create an array of arrays containing the name:value pairs you want, and a function to perform the inclusion check, and add it to the source of GeckoPrefsExporter:
 ```
 var refPrefs = [
