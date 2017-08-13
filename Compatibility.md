@@ -11,7 +11,7 @@ GPE uses APIs that are common to Gecko-based applications.  So I would expect it
 |Pale Moon 27.4.1   |Windows|OK|
 |SeaMonkey 2.46    |Windows|OK|
 |Thunderbird 52.2.0|Windows|Developer Tools -> Scratchpad = Scratchpad error<br />Developer Tools -> Developer Toolbox -> Scratchpad = OK|
-|TorBrowser 7.0.2  |Windows|OK|
+|Tor Browser 7.0.2  |Windows|OK|
 |Waterfox 54.0.1   |Windows|OK|
 
 [Getting Started](https://github.com/Theemim/GeckoPrefsExporter/wiki/Getting-Started)
