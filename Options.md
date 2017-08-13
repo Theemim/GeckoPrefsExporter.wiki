@@ -1,5 +1,14 @@
 The names, arrangement, and commenting of the options section will help you to understand what each setting does.  Here are examples of how to accomplish some tasks.
-#### 1.  Export the names of the preferences used by an application.
+#### 1.  Export only those prefs which are userset (not at their default values).
+Set options.prefilter.status as shown below and perform your export.  This type of export can be compared to prefs.js.
+```
+status: {
+  incUserset:        true,            // Include prefs with status userset?
+  incDefault:        false,           // Include prefs with status default?
+  incLocked:         false,           // Include prefs with status locked?
+},
+```
+#### 2.  Export the names of the preferences used by an application.
 
 Set options.txtCsv as shown below and perform a txt or csv export.
 ```
@@ -11,15 +20,6 @@ txtCsv: {
     outputPrefDefValue:  false,           // Output pref default value field?
     outputHeader:        false,           // Output header with field descriptions?
   },
-```
-#### 2.  Export only those prefs which are userset (not at their default values).
-Set options.prefilter.status as shown below and perform your export.
-```
-status: {
-  incUserset:        true,            // Include prefs with status userset?
-  incDefault:        false,           // Include prefs with status default?
-  incLocked:         false,           // Include prefs with status locked?
-},
 ```
 #### 3.  Export prefs with names that match the [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `/telemetry|reporting/i`.
 Set options.filter as shown below and perform your export.
@@ -43,7 +43,7 @@ filter: {
   debug:               false,                // In case of trouble with filtering
 },
 ```
-#### 5. Export prefs in function call format so that you can compare them to those in a source file.  For example, diffing against someone's user.js or comparing functional call results via a tool like [firefox-prefjs-surveyer](https://github.com/cat-in-136/firefox-prefjs-surveyer).
+#### 5. Export prefs in function call format so that you can compare them to those in a source file.  For example, diffing against someone's user.js or comparing simulated function call results via a tool like [firefox-prefjs-surveyer](https://github.com/cat-in-136/firefox-prefjs-surveyer).
 Set options.exportFormat to "js", adjust options.js if necessary, and perform your export.  Then compare your results.
 #### 6. Export prefs with names or values that match `/privacy/i` but don't include prefs with names that are on a list.
 First create an array of the pref names you want to exclude and add that to the GeckoPrefsExporter source:
