@@ -1,8 +1,8 @@
 GPE uses APIs that are common to Gecko-based applications.  So I would expect it to work in most if not all of them.  These are the results of my initial compatibility tests:
 
 |App                |OS     |Result|
-|:------------------|:------|:---|
-|Firefox 57 Nightly |Windows|OK (may break as changes are made, I'll try to keep up with that)
+|:------------------|:------|:-----|
+|Firefox 57 Nightly |Windows|OK, but may break when changes are made (I'll try to keep up with that)|
 |Firefox 55.0       |Windows|OK|
 |Firefox 54.0.1     |Windows|OK|
 |Firefox 52.0.1     |Ubuntu |OK|
